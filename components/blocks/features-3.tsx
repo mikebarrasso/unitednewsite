@@ -70,7 +70,7 @@ export function Features3() {
     },
     {
       name: "Estate planning documents",
-      url: "https://images.unsplash.com/photo-1450101499163-c8848e66ad02?q=80&w=1740&auto=format&fit=crop",
+      url: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1740&auto=format&fit=crop",
     },
     {
       name: "Investment strategy meeting",
