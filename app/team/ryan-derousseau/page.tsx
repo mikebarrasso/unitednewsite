@@ -49,7 +49,7 @@ export default function RyanDerousseauPage(): ReactNode {
           title="Financial Advisor"
           initials="RD"
           image="/SHOT_02_003-scaled.jpg"
-          summary="Ryan specializes in working with growing families, career changers, mid-to-late career professionals, therapists, private and group practitioners, and the self-employed \u2014 enabling them to thrive financially so they can focus on other life goals."
+          summary="Ryan specializes in working with growing families, career changers, mid-to-late career professionals, therapists, private and group practitioners, and the self-employed — enabling them to thrive financially so they can focus on other life goals."
           location="Hauppauge & Huntington, NY (also serves clients virtually nationwide)"
           sections={[
             {
