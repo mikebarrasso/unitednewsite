@@ -44,7 +44,7 @@ export default function MichaelBarrassoPage(): ReactNode {
           title="Director of Business Development"
           initials="MB"
           image="/SHOT_04_051-scaled%20(4).jpg"
-          summary="Director of Business Development at United Financial Planning Group, specializing in strategic growth initiatives and optimizing the firm\u2019s operations to support this growth. In his first year, Michael contributed to the firm\u2019s most successful year yet, supporting the addition of $50M in net new assets under management while streamlining operations to enhance efficiency and client service."
+          summary="Director of Business Development at United Financial Planning Group, specializing in strategic growth initiatives and optimizing the firm’s operations to support this growth. In his first year, Michael contributed to the firm’s most successful year yet, supporting the addition of $50M in net new assets under management while streamlining operations to enhance efficiency and client service."
           sections={[
             {
               title: "Background",
