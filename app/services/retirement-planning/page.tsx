@@ -106,6 +106,18 @@ export default function RetirementPlanningPage(): ReactNode {
               work, so the same CFP® professionals and CPAs evaluate every
               income decision from both sides of the table.
             </p>
+            <p className="text-foreground/70 leading-relaxed mt-4">
+              If you are preparing for the years before required
+              distributions begin, our guide to{" "}
+              <Link
+                href="/blog/pre-retirement-tax-transition-managing-brackets-rmds"
+                className="text-[#1e6eae] underline hover:no-underline"
+              >
+                retirement tax planning and managing taxes before RMDs
+              </Link>{" "}
+              explains how Roth conversions, Medicare income thresholds, and
+              charitable distributions are often considered together.
+            </p>
           </div>
         </section>
 

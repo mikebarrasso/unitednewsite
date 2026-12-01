@@ -98,6 +98,17 @@ export default function TaxPlanningPage(): ReactNode {
               work, so the same CFP® professionals and CPAs manage your
               retirement income coordination and your tax return together.
             </p>
+            <p className="text-foreground/70 leading-relaxed mt-4">
+              To see how these decisions fit together in the years before
+              required distributions begin, read our guide to{" "}
+              <Link
+                href="/blog/pre-retirement-tax-transition-managing-brackets-rmds"
+                className="text-[#1e6eae] underline hover:no-underline"
+              >
+                retirement tax planning and managing taxes before RMDs
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

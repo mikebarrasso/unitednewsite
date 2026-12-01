@@ -1,5 +1,6 @@
 {
   "authorSlug": "gerry-barrasso",
+  "ctaFocus": "retirement tax planning",
   "relatedServices": [
     "/services/tax-planning",
     "/services/retirement-planning",
@@ -7,26 +8,30 @@
     "/services/investment-management"
   ],
   "relatedSlugs": [
+    "roth-conversion-strategy-pre-retirees",
     "modern-guide-retirement-planning",
-    "retirement-portfolio-strategies-market-downturns",
     "secure-retirement-investment-management"
   ],
   "faqs": [
     {
+      "question": "What is retirement tax planning?",
+      "answer": "Retirement tax planning is the process of coordinating when and how money leaves your accounts so that taxes are considered alongside your income needs. It commonly involves Roth conversion timing, required minimum distributions, Medicare income thresholds (IRMAA), and charitable distributions. The right approach depends on your income, account types, and tax situation, and every strategy involves trade-offs."
+    },
+    {
+      "question": "How is retirement income taxed?",
+      "answer": "In general, the taxable portion of traditional IRA and pre-tax 401(k) withdrawals is included in ordinary income, qualified Roth withdrawals are generally not taxable, and some Social Security benefits may be taxable depending on your combined income. Interest, dividends and realized gains in taxable accounts may also be taxed, and state rules differ from federal rules. Because these sources interact, the order and timing of withdrawals can matter."
+    },
+    {
       "question": "When do Required Minimum Distributions begin?",
-      "answer": "Under the SECURE 2.0 Act, the age at which Required Minimum Distributions (RMDs) must begin is 73 for individuals who turn 72 after December 31, 2022. The RMD age is scheduled to increase to 75 for individuals who turn 74 after December 31, 2032. RMDs apply to traditional IRAs, SEP IRAs, SIMPLE IRAs, and most employer-sponsored plans including traditional 401(k)s and 403(b)s. Roth IRAs are not subject to RMDs during the account owner&rsquo;s lifetime."
+      "answer": "Under SECURE 2.0, the RMD starting age is generally 73 for people born from 1951 through 1959 and 75 for people born in 1960 or later. The first RMD is generally due by April 1 of the year after you reach your applicable age, and later RMDs are due by December 31 each year. RMDs apply to traditional IRAs, SEP IRAs, SIMPLE IRAs, and most employer plans such as traditional 401(k)s and 403(b)s. Roth IRAs are not subject to RMDs during the original owner's lifetime. Source: IRS and Congressional Research Service, checked December 1, 2026."
     },
     {
-      "question": "What is the tax gap and why is it a planning opportunity?",
-      "answer": "The “tax gap” refers to the period between when someone retires and when their Required Minimum Distributions begin at age 73. During this window, many retirees have significantly lower taxable income than they did during their working years. They are no longer receiving a salary, Social Security may not yet have begun, and RMDs have not started. This creates an opportunity to take advantage of lower tax brackets by doing Roth conversions, harvesting capital gains at preferential rates, or otherwise moving money out of tax-deferred accounts at relatively low tax cost."
-    },
-    {
-      "question": "What is IRMAA and how does it affect Medicare premiums?",
-      "answer": "IRMAA stands for Income-Related Monthly Adjustment Amount. It is a surcharge added to Medicare Part B and Part D premiums for beneficiaries whose income exceeds certain thresholds. Medicare uses your income from two years prior (e.g., your 2024 income affects your 2026 Medicare premiums). The surcharges can be significant: at the highest income brackets, Part B premiums can more than triple compared to the base rate. Because IRMAA is calculated on Modified Adjusted Gross Income (MAGI), Roth conversions in the pre-retirement tax gap years can inadvertently trigger or increase IRMAA in retirement. This must be carefully modeled."
+      "question": "What is IRMAA and how can it affect Medicare premiums?",
+      "answer": "IRMAA stands for Income-Related Monthly Adjustment Amount. It is a surcharge added to Medicare Part B and Part D premiums for people whose modified adjusted gross income (MAGI) exceeds certain thresholds, and it is based on income from two years earlier. For 2026, CMS lists surcharges beginning above $109,000 of MAGI for individual filers and $218,000 for joint filers, with the standard Part B premium at $202.90 per month. For 2027, those figures are $112,000, $224,000 and $209.40. Because the tiers work like steps, a Roth conversion that raises MAGI could increase premiums two years later, so the trade-off should be modeled. Source: CMS 2026 and 2027 fact sheets, checked December 1, 2026."
     },
     {
       "question": "What is a Qualified Charitable Distribution?",
-      "answer": "A Qualified Charitable Distribution (QCD) allows IRA owners who are age 70½ or older to transfer up to $105,000 per year (indexed for inflation after 2023) directly from their IRA to a qualified charity. The QCD counts toward the IRA owner&rsquo;s RMD for the year but is excluded from their taxable income. This is more tax-efficient than taking an RMD and then donating cash, because the QCD exclusion reduces Adjusted Gross Income directly,which can lower Social Security taxation, reduce IRMAA exposure, and keep the donor in a lower tax bracket."
+      "answer": "A Qualified Charitable Distribution (QCD) allows IRA owners who are age 70½ or older to transfer money directly from an IRA to a qualified charity. For 2026 the limit is $111,000 per person, and the limit is indexed for inflation. A QCD can count toward the RMD for the year and is excluded from adjusted gross income, which may affect how much Social Security is taxable and whether IRMAA thresholds are crossed. The transfer must go directly from the IRA custodian to the charity. Source: IRS Notice 2025-67, checked December 1, 2026."
     }
   ]
 }
