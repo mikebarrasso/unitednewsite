@@ -39,7 +39,7 @@ const logos: LogoItem[] = [
   },
   {
     node: (
-      <span className="font-serif text-lg font-medium text-foreground/60 whitespace-nowrap">
+      <span className="font-serif text-xl sm:text-2xl font-medium text-foreground/60 whitespace-nowrap">
         GOBankingRates
       </span>
     ),
