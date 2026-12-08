@@ -17,12 +17,20 @@
       "answer": "A Roth conversion moves money from a traditional IRA (or other pre-tax retirement account) into a Roth IRA. The converted amount is added to your taxable income in the year of the conversion and taxed at your ordinary income rate. In exchange, the funds may grow tax-free inside the Roth IRA and are not subject to Required Minimum Distributions during the original owner's lifetime. Qualified withdrawals are generally free of federal income tax."
     },
     {
+      "question": "How much should I convert to a Roth IRA each year?",
+      "answer": "There is no standard amount. Many households estimate their taxable income before the conversion, then size it to stay within a chosen federal tax bracket and below the next IRMAA threshold. Social Security taxation, the Net Investment Income Tax, and state tax can change the result, so the amount is usually set after modeling your own numbers."
+    },
+    {
       "question": "What is the Roth conversion window for pre-retirees?",
       "answer": "The conversion window is the period between leaving full-time work, or significantly reducing earned income, and the start of Required Minimum Distributions and Social Security benefits. During this period, some pre-retirees are in a lower tax bracket than during their peak earning years and possibly lower than the bracket they expect once RMDs begin. Whether a conversion makes sense depends on your income, brackets, and plans."
     },
     {
+      "question": "When might a Roth conversion not make sense?",
+      "answer": "A conversion may be a weaker fit if you expect a lower tax rate later, if the tax would have to be paid from the IRA itself, if the conversion would cross an IRMAA threshold or bracket edge by a small amount, or if you may need the cash soon. Each of these depends on your own numbers, so it is worth modeling before you convert."
+    },
+    {
       "question": "At what age do Required Minimum Distributions start?",
-      "answer": "Under SECURE 2.0, the RMD starting age is generally 73 for people born from 1951 through 1958 and 75 for people born in 1960 or later. People born in 1959 fall between the two rules, so confirm current IRS guidance for your situation. Your start age affects how long your conversion window may be."
+      "answer": "Under SECURE 2.0, the RMD starting age is generally 73 for people born from 1951 through 1958 and 75 for people born in 1960 or later. People born in 1959 fall between the two statutory rules, and regulations the IRS proposed in 2024 would apply age 73 to them, so confirm current IRS guidance for your situation. Your start age affects how long your conversion window may be."
     },
     {
       "question": "What is IRMAA and how does it affect Roth conversion planning?",
@@ -31,10 +39,6 @@
     {
       "question": "What is the Roth five-year rule?",
       "answer": "There are two five-year rules for Roth IRAs. The first applies to earnings: to take qualified, tax-free withdrawals of earnings, the account must have been open for at least five tax years and the owner must be age 59½ or older. The second applies to each conversion: converted funds generally must stay in the Roth for five years before withdrawal to avoid the 10% early withdrawal penalty if the owner is under 59½. For owners already over 59½, the conversion penalty rule is generally less of a concern, but the earnings rule still matters when opening a first Roth IRA."
-    },
-    {
-      "question": "Should I pay Roth conversion taxes from my IRA or from outside funds?",
-      "answer": "Paying the tax from outside the IRA, such as from a taxable brokerage account or savings, generally allows the full converted amount to move into the Roth. Withholding tax from the IRA itself reduces the amount converted and, if you are under age 59½, may trigger a 10% early withdrawal penalty on the withheld portion. The right choice depends on your situation."
     }
   ],
   "ctaFocus": "Roth conversion timing and tax planning",
